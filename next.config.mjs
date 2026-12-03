@@ -5,7 +5,7 @@ const nextConfig = {
     // Old backend (keep)
     {
       protocol: "https",
-      hostname: "genki-backend.justaddcollagen.com",
+      hostname: "https://justaddcollagen.com/Dashboard/",
       pathname: "/wp-content/uploads/**",
     },
 

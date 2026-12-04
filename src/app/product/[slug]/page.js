@@ -1,4 +1,4 @@
-import { fetchFromApiWc } from '@/utils/api';
+import { fetchFromApiWc } from '@/utils/api-server';
 import { React, cache } from 'react';
 import Gallery from '@/components/Product/page/Gallery';
 import Description from '@/components/Product/page/Description';
